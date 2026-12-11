@@ -1,15 +1,29 @@
-This program uses pytubefixed and moviepy to download, then combine YouTube videos into a MP4 video for archiving. It also has a function to download only the audio in mp4a, mp3, and waw formats.
-To run the program you'll need Python, pytubefixed, and moviepy installed. Without those, this program simply just won't function. 
+## YouTube Downloader
 
-I made this program over the course of 3ish days as a "fun" project after my Music Quiz Auto Checker program, which used so much of my brain power.
-I'd also grown extremely frustrated with YTDLP as it felt extremely unreliable and clunky to use, especially for people who aren't as tech savvy. I plan on making this into a runnable .exe file eventually, but I am not in a rush to get to it.
-There is plenty of code comments, the main chunk of code in regards to Tkinter wasn't made by me but also, it's really ugly so I don't care. Feel free to make a better interface! 
+This is a YouTube downloader, it mirrors something like YTD or YTD-Interface however it should be more robust.
 
-I might come back to fix things as they break, but I can't promise anything. 
-Hope you have fun using my program, and it can help you save some important videos!
+## Installation
 
-To run the program, either run the .exe install the various dependencies and run it through Python.
+You can download the app directly from release if you want that. 
 
-Little fyi, the download is VERY cpu intensive, so just be prepared for that if you are downloading in anything above 1080p.
+You can also download the source code and then build via pip from there. There isn't a requirements .txt file because I forgot to include it (whoops), but the needed libraries are 
+- MoviePy
+- Pytubefixed
+- PyQT6
 
-Love, Toro. 
+Then you just need to run:
+
+`pyinstaller --clean -noconfirm UI.spec`
+
+And you will then find the finished .exe file inside a folder called dist.
+
+## Usage 
+
+It's pretty simple, you just copy paste in your link, select video quality or audio quality, a destination for the finished file, and then you just wait! There some extra things in this program, some work, others do not. 
+
+- Playlist downloader, allows you to download full playlists. 
+- YouTube Authenticator (enabled by default) does NOT work currently, turn it off. 
+
+## WARNING
+
+This program is VERY CPU and GPU heavy, ESPECIALLY if you are downloading 1080P or above, it will slow down the rest of your computer. Just keep this in mind as you are using it. 
